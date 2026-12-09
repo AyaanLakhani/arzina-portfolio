@@ -3,7 +3,7 @@
 
 backend:
   name: github
-  repo: YOUR-GITHUB-USERNAME/arzina-portfolio   # <-- change this to the real repo
+  repo: AyaanLakhani/arzina-portfolio
   branch: main
   commit_messages:
     update: "Update site content"
