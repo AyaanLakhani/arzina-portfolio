@@ -1,8 +1,9 @@
 # Arzina Lakhani — portfolio site
 
-This is a plain HTML/CSS/JS website with no build step. All of the words and images live in
-`content/site.json`. Arzina edits them through a simple admin page at `/admin`,
-which is powered by [Decap CMS](https://decapcms.org).
+This is a plain HTML/CSS/JS website with no build step, hosted free on GitHub Pages.
+All of the words and images live in `content/site.json`. Arzina edits them through a simple
+admin page at `/admin`, powered by [Sveltia CMS](https://github.com/sveltia/sveltia-cms),
+which is free and open source.
 
 ```
 index.html          page structure
@@ -12,6 +13,9 @@ content/site.json   ALL site text and image paths
 admin/              the /admin editor (config.yml defines its forms)
 images/             featured photo; CMS uploads go to images/uploads/
 ```
+
+Live site: https://ayaanlakhani.github.io/arzina-portfolio/
+Editor: https://ayaanlakhani.github.io/arzina-portfolio/admin/
 
 ## Preview on your computer
 
@@ -25,37 +29,33 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000.
 
-To try the editor locally as well, run this in a second terminal:
+## One-time setup (already done once; keep for reference)
 
-```sh
-cd ~/Desktop/arzina-portfolio
-npx decap-server
-```
-
-Then open http://localhost:8000/admin/. Changes save straight into `content/site.json`.
-
-## One-time setup to go live (about 15 minutes)
-
-1. **Put the code on GitHub.** Create a repository, for example `arzina-portfolio`, and push this folder to it on the `main` branch.
-2. **Point the editor at the repo.** In `admin/config.yml`, change `repo:` to `your-github-username/arzina-portfolio`. Then commit and push.
-3. **Host it on Netlify (free).**
-   1. Go to Add new site → Import an existing project → GitHub, then pick the repo.
-   2. Leave the build command empty and set the publish directory to `.`.
-   3. Netlify gives you a `something.netlify.app` address. You can rename it, or add a custom domain under Domain management.
-4. **Let the editor log in with GitHub.**
-   1. On GitHub, go to Settings → Developer settings → OAuth Apps → New OAuth App.
-   2. Set *Homepage URL* to your Netlify address.
-   3. Set *Authorization callback URL* to `https://api.netlify.com/auth/done`.
-   4. Copy the Client ID and generate a Client Secret.
-   5. On Netlify, open the site's settings and find Access control → OAuth (sometimes called "Access & security"). Install a GitHub provider and paste in the ID and secret.
-5. **Give Arzina access.** She creates a free GitHub account. In the repo, go to Settings → Collaborators → Add people and invite her. She accepts the email invite.
+1. **Make the repo public.** In the repo, go to Settings → General → Danger Zone → Change visibility → Public.
+   Free GitHub accounts can only use Pages with public repos.
+2. **Turn on Pages.** Go to Settings → Pages → Build and deployment. Set *Source* to "Deploy from a branch", pick the
+   `main` branch and the `/ (root)` folder, and click Save. The site is live after about a minute.
+3. **Give Arzina access.** She creates a free GitHub account. In the repo, go to Settings → Collaborators → Add people and invite her. She accepts the email invite.
 
 ## How Arzina edits the site
 
-1. Go to `https://<your-site>/admin/` and click **Login with GitHub**.
-2. Open **Site content → Website text & images**.
-3. Change any text. Add, remove or drag to reorder work items, and upload photos.
-4. Click **Publish → Publish now**. The live site updates in about a minute.
+**First time only: create a GitHub access token.**
+
+1. Signed in to GitHub, go to https://github.com/settings/personal-access-tokens/new.
+2. Name it "Portfolio editor" and pick an expiry. One year is fine.
+3. Under *Resource owner*, choose **AyaanLakhani**. Under *Repository access*, choose **Only select repositories**
+   and select `arzina-portfolio`. If the repo doesn't appear, ask Ayaan to allow fine-grained tokens for the repo, or use
+   a classic token from https://github.com/settings/tokens with the **repo** scope ticked.
+4. Under *Repository permissions*, set **Contents** to **Read and write**.
+5. Click Generate token and copy it. Save it somewhere safe, such as a password manager.
+
+**Every time:**
+
+1. Go to https://ayaanlakhani.github.io/arzina-portfolio/admin/.
+2. Choose **Sign in with token** and paste the token. The browser remembers it afterwards.
+3. Open **Site content → Website text & images**.
+4. Change any text. Add, remove or drag to reorder work items, and upload photos.
+5. Click **Save**. The live site updates in about a minute. Refresh the page to see the change.
 
 Every change is saved in GitHub's history, so any mistake can be undone.
 
@@ -65,3 +65,8 @@ Every change is saved in GitHub's history, so any mistake can be undone.
 - The fonts are Cormorant Garamond, Newsreader and Montserrat, loaded from Google Fonts in `index.html`.
 - To add a new kind of content, add the field in `admin/config.yml`, then add it in `index.html`
   using `data-field="section.field"`. Plain text fields need nothing more. Lists, such as work items, need rendering code in `js/main.js`.
+- Keep paths relative, as in `css/styles.css`, not `/css/styles.css`, because the site lives in the `/arzina-portfolio/` subfolder.
+
+## Custom domain (optional)
+
+Buy a domain from any registrar. Add it under Settings → Pages → Custom domain, and follow GitHub's DNS instructions.

@@ -6,7 +6,7 @@
 (function () {
   "use strict";
 
-  var CONTENT_URL = "/content/site.json";
+  var CONTENT_URL = "content/site.json";
 
   // Read "a.b.c" from an object; returns "" when missing.
   function get(obj, path) {
@@ -23,6 +23,17 @@
     if (/^[\/#.]/.test(url)) return url; // relative paths and anchors
     if (/^[\w.-]+\.[a-z]{2,}(\/|$)/i.test(url)) return "https://" + url; // "example.com/x"
     return "";
+  }
+
+  // Image paths: https URLs, or paths inside this site. A leading "/" is
+  // dropped so images also work when the site lives in a subfolder
+  // (e.g. username.github.io/arzina-portfolio/).
+  function safeSrc(src) {
+    src = String(src || "").trim();
+    if (!src) return "";
+    if (/^https:\/\//i.test(src)) return src;
+    if (/^[a-z][a-z0-9+.-]*:/i.test(src)) return ""; // other schemes not allowed
+    return src.replace(/^\/+/, "");
   }
 
   function escapeHtml(s) {
@@ -72,7 +83,7 @@
     });
 
     document.querySelectorAll("[data-src-field]").forEach(function (img) {
-      var src = safeUrl(get(data, img.getAttribute("data-src-field")));
+      var src = safeSrc(get(data, img.getAttribute("data-src-field")));
       if (src) img.src = src;
       img.alt = get(data, img.getAttribute("data-alt-field") || "") || "";
     });

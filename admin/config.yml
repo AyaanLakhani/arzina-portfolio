@@ -1,5 +1,6 @@
-# Decap CMS configuration: the forms Arzina sees at /admin.
-# Docs: https://decapcms.org/docs/configuration-options/
+# Sveltia CMS configuration: the forms Arzina sees at /admin.
+# Sveltia reads the same format as Decap CMS.
+# Docs: https://github.com/sveltia/sveltia-cms
 
 backend:
   name: github
@@ -9,12 +10,8 @@ backend:
     update: "Update site content"
     uploadMedia: "Upload {{path}}"
 
-# Lets you test the editor on your own computer with `npx decap-server`.
-# Ignored on the live site.
-local_backend: true
-
 media_folder: images/uploads
-public_folder: /images/uploads
+public_folder: images/uploads   # no leading "/" so paths work under /arzina-portfolio/
 
 collections:
   - name: site
