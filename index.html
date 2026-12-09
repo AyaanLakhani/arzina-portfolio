@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arzina Lakhani</title>
+  <meta name="description" content="Researcher and policy practitioner working on migration, environmental change and institutions.">
+  <meta name="theme-color" content="#F6F3ED">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Montserrat:wght@300;400;500&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&display=swap">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top" data-field="name">Arzina Lakhani</a>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="is-loading">
+    <!-- 01 / Intro -->
+    <section id="top" class="hero wrap" aria-labelledby="hero-headline">
+      <p class="label">01 / Intro</p>
+      <p class="role" data-field="hero.role"></p>
+      <h1 id="hero-headline" class="headline" data-field="hero.headline"></h1>
+      <p class="tagline" data-field="hero.tagline"></p>
+      <p class="intro" data-field="hero.intro"></p>
+    </section>
+
+    <figure class="banner wrap" data-show-if="hero.image">
+      <img data-src-field="hero.image" data-alt-field="hero.image_alt" alt="" width="1493" height="640" fetchpriority="high">
+    </figure>
+
+    <!-- 02 / About -->
+    <section id="about" class="section wrap" aria-labelledby="about-heading">
+      <p class="label">02 / About</p>
+      <div class="about-grid">
+        <figure class="about-photo" data-show-if="about.photo">
+          <img data-src-field="about.photo" data-alt-field="about.photo_alt" alt="" loading="lazy">
+        </figure>
+        <div class="about-body">
+          <h2 id="about-heading" class="section-heading" data-field="about.heading"></h2>
+          <div class="prose" data-markdown-field="about.bio"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Work -->
+    <section id="work" class="section wrap" aria-labelledby="work-heading">
+      <p class="label">03 / Work</p>
+      <h2 id="work-heading" class="section-heading" data-field="work.heading"></h2>
+      <p class="section-intro" data-field="work.intro"></p>
+      <ol class="work-list" id="work-list"></ol>
+    </section>
+
+    <!-- 04 / Contact -->
+    <section id="contact" class="section wrap" aria-labelledby="contact-heading">
+      <p class="label">04 / Contact</p>
+      <h2 id="contact-heading" class="contact-heading" data-field="contact.heading"></h2>
+      <p class="section-intro" data-field="contact.text"></p>
+      <a class="contact-email" id="contact-email" href="#"></a>
+      <ul class="contact-links" id="contact-links"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>&copy; <span id="year"></span> <span data-field="name">Arzina Lakhani</span></p>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <noscript>
+    <p class="wrap">This site needs JavaScript turned on to show its content.</p>
+  </noscript>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

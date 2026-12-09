@@ -1,0 +1,60 @@
+{
+  "name": "Arzina Lakhani",
+  "seo": {
+    "title": "Arzina Lakhani — Researcher & Policy Practitioner",
+    "description": "Researching the relationships between migration, environmental change, and the institutions that shape people’s futures."
+  },
+  "hero": {
+    "role": "Researcher · Policy Practitioner",
+    "headline": "Hi, I’m Arzina.",
+    "tagline": "I work at the meeting point of people, place, and a changing climate.",
+    "intro": "Researching the relationships between migration, environmental change, and the institutions that shape people’s futures.",
+    "image": "/images/featured.jpg",
+    "image_alt": "Sepia photograph of the Charminar in Hyderabad and a neighbouring historic building, rising above the trees and rooftops of the old city."
+  },
+  "about": {
+    "heading": "About",
+    "photo": "",
+    "photo_alt": "",
+    "bio": "[Placeholder — replace with your bio.] A short introduction to who you are, where you’re based, and the questions that drive your work.\n\n[Placeholder] A second paragraph on your background: education, past roles, and the places and communities you work with. You can add **bold**, *italics* and [links](https://example.com)."
+  },
+  "work": {
+    "heading": "Selected work",
+    "intro": "",
+    "items": [
+      {
+        "title": "[Placeholder] Title of a research paper",
+        "type": "Paper",
+        "year": "2025",
+        "description": "One or two sentences on what the paper asks and what it found.",
+        "link": "",
+        "link_label": "Read"
+      },
+      {
+        "title": "[Placeholder] Title of a policy report",
+        "type": "Report",
+        "year": "2024",
+        "description": "One or two sentences on the report, who it was for, and its recommendations.",
+        "link": "",
+        "link_label": "Read"
+      },
+      {
+        "title": "[Placeholder] Title of a project",
+        "type": "Project",
+        "year": "2023",
+        "description": "One or two sentences on the project, the partners involved, and your role.",
+        "link": "",
+        "link_label": "View"
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Get in touch.",
+    "text": "[Placeholder] For research collaborations, speaking, or policy work, the best way to reach me is by email.",
+    "email": "hello@example.com",
+    "links": [
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/" },
+      { "label": "Google Scholar", "url": "https://scholar.google.com/" }
+    ]
+  }
+}
