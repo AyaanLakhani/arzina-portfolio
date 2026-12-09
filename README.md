@@ -14,8 +14,8 @@ admin/              the /admin editor (config.yml defines its forms)
 images/             featured photo; CMS uploads go to images/uploads/
 ```
 
-Live site: https://ayaanlakhani.github.io/arzina-portfolio/
-Editor: https://ayaanlakhani.github.io/arzina-portfolio/admin/
+Live site: https://arzinalakhani.github.io/ArzinaLakhani/
+Editor: https://arzinalakhani.github.io/ArzinaLakhani/admin/
 
 ## Preview on your computer
 
@@ -43,15 +43,15 @@ Then open http://localhost:8000.
 
 1. Signed in to GitHub, go to https://github.com/settings/personal-access-tokens/new.
 2. Name it "Portfolio editor" and pick an expiry. One year is fine.
-3. Under *Resource owner*, choose **AyaanLakhani**. Under *Repository access*, choose **Only select repositories**
-   and select `arzina-portfolio`. If the repo doesn't appear, ask Ayaan to allow fine-grained tokens for the repo, or use
+3. Under *Resource owner*, choose **arzinalakhani**. Under *Repository access*, choose **Only select repositories**
+   and select `ArzinaLakhani`. If the repo doesn't appear, ask an organization owner to allow fine-grained tokens (Organization settings → Personal access tokens), or use
    a classic token from https://github.com/settings/tokens with the **repo** scope ticked.
 4. Under *Repository permissions*, set **Contents** to **Read and write**.
 5. Click Generate token and copy it. Save it somewhere safe, such as a password manager.
 
 **Every time:**
 
-1. Go to https://ayaanlakhani.github.io/arzina-portfolio/admin/.
+1. Go to https://arzinalakhani.github.io/ArzinaLakhani/admin/.
 2. Choose **Sign in with token** and paste the token. The browser remembers it afterwards.
 3. Open **Site content → Website text & images**.
 4. Change any text. Add, remove or drag to reorder work items, and upload photos.
@@ -65,7 +65,7 @@ Every change is saved in GitHub's history, so any mistake can be undone.
 - The fonts are Cormorant Garamond, Newsreader and Montserrat, loaded from Google Fonts in `index.html`.
 - To add a new kind of content, add the field in `admin/config.yml`, then add it in `index.html`
   using `data-field="section.field"`. Plain text fields need nothing more. Lists, such as work items, need rendering code in `js/main.js`.
-- Keep paths relative, as in `css/styles.css`, not `/css/styles.css`, because the site lives in the `/arzina-portfolio/` subfolder.
+- Keep paths relative, as in `css/styles.css`, not `/css/styles.css`, because the site lives in the `/ArzinaLakhani/` subfolder.
 
 ## Custom domain (optional)
 

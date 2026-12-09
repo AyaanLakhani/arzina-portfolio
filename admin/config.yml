@@ -4,14 +4,14 @@
 
 backend:
   name: github
-  repo: AyaanLakhani/arzina-portfolio
+  repo: arzinalakhani/ArzinaLakhani
   branch: main
   commit_messages:
     update: "Update site content"
     uploadMedia: "Upload {{path}}"
 
 media_folder: images/uploads
-public_folder: images/uploads   # no leading "/" so paths work under /arzina-portfolio/
+public_folder: images/uploads   # no leading "/" so paths work in a subfolder like /ArzinaLakhani/
 
 collections:
   - name: site
